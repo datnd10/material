@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f8f9fc;
+  --color-foreground: #181b2f;
+  --color-muted: #eef0f7;
+  --color-muted-foreground: #616780;
+  --color-border: #e2e5ef;
+  --color-primary: #5539d5;
+  --color-primary-foreground: #fff;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  body { @apply m-0 bg-background text-foreground antialiased; }
+  button:not(:disabled), select { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; }
+  select, textarea { @apply min-h-10 rounded-lg border border-border bg-white px-3 py-2 text-sm; }
+}
